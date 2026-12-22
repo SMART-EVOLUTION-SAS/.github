@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+    width="48" height="48" viewBox="0 0 24 24">
+
+    <defs>
+        <linearGradient id="brand"
+            x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stop-color="#217ba5"/>
+            <stop offset="100%" stop-color="#65b49a"/>
+        </linearGradient>
+    </defs>
+
+    <g fill="none"
+       stroke="url(#brand)"
+       stroke-width="1.8"
+       stroke-linecap="round"
+       stroke-linejoin="round">
+
+        <path d="M12 3L4 6V12C4 17 8 20 12 22
+                 C16 20 20 17 20 12V6Z"/>
+        <path d="M8 12L11 15L16 9"/>
+
+    </g>
+</svg>
